@@ -1,9 +1,8 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <title>Orçamento de telhados pelo WhatsApp</title>
-<meta name="claude:search" content="Página em português para pedir orçamento de telhados pelo WhatsApp. Tem um vídeo de montagem de um telhado, um carrossel de maquetes 3D que giram e um formulário de contato.">
+<meta name="claude:search" content="Página em português para pedir orçamento de telhados pelo WhatsApp. Tem um vídeo de montagem de um telhado, uma maquete 3D de casa que gira, imagens de outros tipos de cobertura e um formulário de contato.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Manrope:wght@400;700&display=swap">
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
 <style>
 :root{color-scheme:light;--bg:#f4f5f7;--tx:#111c2e;--sub:#54627a;--card:#fff;--navy:#0b1525;--or:#f28a1e;--ln:#d9dee7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111a29;--tx:#f1f4f9;--sub:#a9b6cb;--card:#1a2538;--ln:#2d3a52}}
@@ -23,15 +22,16 @@ section{padding-block:80px}
 @media(min-width:900px){.palco{grid-template-columns:1fr 2.4fr}}
 .info{padding:36px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.info p{color:#b7c4da}
 .setas{display:flex;gap:10px;margin-top:28px}.setas button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffff55;background:none;color:#fff;font-size:1.5rem;cursor:pointer}
-.cena{height:clamp(360px,62vw,620px);background:radial-gradient(ellipse at 50% 55%,#4a5d7d 0,#1c2a43 45%,#0b1525 80%)}
-model-viewer{width:100%;height:100%;cursor:grab;--poster-color:transparent;--progress-bar-color:#f28a1e}
+.cena{position:relative;min-height:360px;background:radial-gradient(ellipse at 50% 55%,#4a5d7d 0,#1c2a43 45%,#0b1525 80%)}
+model-viewer{display:block;width:100%;height:100%;cursor:grab;--poster-color:transparent;--progress-bar-color:#f28a1e}
+#foto{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .minis{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:14px;overflow-x:auto;padding:18px 2px}
 .minis button{background:var(--card);color:var(--tx);border:1px solid var(--ln);border-bottom:4px solid var(--ln);border-radius:10px;padding:0;overflow:hidden;cursor:pointer;font:700 .95rem Manrope,sans-serif}
 .minis img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}.minis span{display:block;padding:10px}.minis [aria-current=true]{border-color:var(--or)}
-.passos{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));list-style:none;padding:0;margin:28px 0 0;counter-reset:p}
+.passos{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));list-style:none;padding:0;margin:28px 0 0;counter-reset:p}
 .passos li{border-top:3px solid var(--or);padding-top:16px;counter-increment:p}.passos li::before{content:counter(p);font:700 2.4rem Sora,sans-serif}.passos p{color:var(--sub)}
 .contato{display:grid;gap:44px}@media(min-width:900px){.contato{grid-template-columns:1fr 1.2fr}}
-form{background:var(--card);color:var(--tx);border-radius:14px;padding:30px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+form{background:var(--card);color:var(--tx);border-radius:14px;padding:30px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
 label{display:grid;gap:6px;font-weight:700;font-size:.92rem;align-content:start}.full{grid-column:1/-1}
 input,select,textarea{font:inherit;font-weight:400;width:100%;padding:12px;border:1px solid var(--ln);border-radius:6px;background:var(--bg);color:var(--tx)}
 footer{padding-block:28px 90px;border-top:1px solid #ffffff22}
@@ -47,12 +47,6 @@ footer{padding-block:28px 90px;border-top:1px solid #ffffff22}
 @media(max-width:899px){#topo .tela{max-width:min(100%,56svh)}#topo .txt p{font-size:1rem}}
 .intro{color:var(--sub);max-width:38em;font-size:1.1rem;margin-bottom:28px}
 h2{text-wrap:balance}.bt:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-.cena{position:relative}
-#foto{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-[hidden]{display:none!important}
-.modo{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:2;display:flex;gap:4px;padding:4px;background:#0b1525cc;border-radius:30px;white-space:nowrap}
-.modo button{border:0;border-radius:24px;padding:9px 18px;background:none;color:#fff;font:700 .92rem Manrope,sans-serif;cursor:pointer}
-.modo [aria-pressed=true]{background:var(--or);color:#111c2e}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 section.w{padding-block:96px}
 footer.w{padding-block:28px 100px}
@@ -62,13 +56,33 @@ nav.w{padding-block:18px}
 html.trava,html.trava body{overflow:hidden;overscroll-behavior:none}
 html.trava #topo .bt,html.trava .desce{visibility:hidden}
 model-viewer:active{cursor:grabbing}
+.maq{text-align:center}.maq .intro{margin-inline:auto}
+.cena3d{height:clamp(320px,70vw,660px);max-height:80svh;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#4a5d7d 0,#1c2a43 45%,#0b1525 80%)}
+#rever{display:none;position:absolute;right:12px;bottom:12px;z-index:2;border:0;border-radius:30px;padding:10px 18px;background:#0b1525d9;color:#fff;font:700 .9rem Manrope,sans-serif;cursor:pointer}
+.fim #rever{display:block}
+.minis{scroll-snap-type:x proximity}.minis button{scroll-snap-align:start}
+@media(max-width:899px){
+section.w{padding-block:56px}
+.palco .cena{order:-1;min-height:0;aspect-ratio:3/2}
+.info{padding:24px}.info h2{margin-bottom:10px}.setas{margin-top:20px}
+.minis{grid-auto-columns:42%}
+#topo nav{gap:12px;font-size:.95rem}#topo nav .bt{padding:10px 14px;font-size:.9rem;white-space:nowrap}
+.hero .bt,.info .bt{align-self:stretch;text-align:center}
+form{padding:20px}
+.flut{font-size:0;gap:0;padding:14px;border-radius:50%}.flut img{width:30px;height:30px}
+}
+@media(max-width:599px) and (orientation:portrait){
+#topo .hero{padding-inline:0;gap:22px}#topo .tela{max-width:100%;border-radius:0;box-shadow:none}#topo .txt{padding-inline:22px}
+}
 </style></head><body>
 <div class="esc" id="topo"><nav class="w"><span>Orçamento de telhados</span><a class="bt" href="#orcamento">Pedir orçamento</a></nav>
-<header class="w hero"><div class="tela" id="tela"><video id="vid" src="assets/video.mp4" poster="assets/inicio.jpg" autoplay muted playsinline preload="auto"></video><img src="assets/casa.jpg" alt="Casa com o telhado pronto"></div>
-<div class="txt"><h1>Seu telhado bem planejado, do madeiramento à última telha</h1><p>Coberturas para casas, garagens, galpões e prédios. Conte como é a sua obra e solicite um orçamento direto pelo WhatsApp.</p><a class="bt" href="#orcamento">Pedir meu orçamento</a></div></header><a class="desce" href="#modelos">Ver os modelos ↓</a></div>
-<section class="w" id="modelos"><h2>Um telhado para cada tipo de obra</h2><p class="intro">Escolha o modelo mais parecido com o seu projeto. Gire pela maquete em 3D ou veja a imagem pronta.</p>
-<div class="palco"><div class="info"><h2 id="nome"></h2><p id="desc"></p><a class="bt" href="#orcamento">Orçar este tipo</a><div class="setas"><button id="ant" aria-label="Maquete anterior">‹</button><button id="prox" aria-label="Próxima maquete">›</button></div></div>
-<div class="cena"><div class="modo" role="group" aria-label="Forma de visualização"><button type="button" id="b3d" aria-pressed="true">Maquete 3D</button><button type="button" id="bimg" aria-pressed="false">Imagem</button></div><img id="foto" alt="" hidden><model-viewer id="mv" camera-controls disable-zoom disable-pan touch-action="pan-y" min-camera-orbit="auto 60deg auto" max-camera-orbit="auto 60deg auto" auto-rotate auto-rotate-delay="0" rotation-per-second="10deg" interaction-prompt="none" camera-orbit="25deg 60deg 85%" field-of-view="30deg" shadow-intensity="1" shadow-softness="1"></model-viewer></div></div>
+<header class="w hero"><div class="tela" id="tela"><video id="vid" src="assets/video.mp4" poster="assets/inicio.jpg" autoplay muted playsinline preload="auto"></video><img src="assets/casa.jpg" alt="Casa com o telhado pronto"><button type="button" id="rever">Ver de novo</button></div>
+<div class="txt"><h1>Seu telhado bem planejado, do madeiramento à última telha</h1><p>Coberturas para casas, garagens, galpões e prédios. Conte como é a sua obra e solicite um orçamento direto pelo WhatsApp.</p><a class="bt" href="#orcamento">Pedir meu orçamento</a></div></header><a class="desce" href="#maquete">Ver a maquete 3D ↓</a></div>
+<section class="w maq" id="maquete"><h2>Maquete 3D da casa</h2><p class="intro">Esta é uma maquete em 3D de uma casa com o telhado pronto. Arraste para os lados e veja o telhado de todos os ângulos.</p>
+<div class="cena3d"><model-viewer id="mv" alt="Maquete 3D de uma casa" poster="assets/casa.jpg" camera-controls disable-zoom disable-pan touch-action="pan-y" min-camera-orbit="auto 60deg auto" max-camera-orbit="auto 60deg auto" auto-rotate auto-rotate-delay="0" rotation-per-second="10deg" interaction-prompt="none" camera-orbit="25deg 60deg 85%" field-of-view="30deg" shadow-intensity="1" shadow-softness="1"></model-viewer></div></section>
+<section class="w" id="modelos" style="padding-top:0"><h2>Um telhado para cada tipo de obra</h2><p class="intro">Escolha o modelo mais parecido com o seu projeto. Toque nas miniaturas ou use as setas para ver cada um.</p>
+<div class="palco"><div class="info"><h2 id="nome"></h2><p id="desc"></p><a class="bt" href="#orcamento">Orçar este tipo</a><div class="setas"><button id="ant" aria-label="Modelo anterior">‹</button><button id="prox" aria-label="Próximo modelo">›</button></div></div>
+<div class="cena"><img id="foto" src="assets/casa.jpg" alt=""></div></div>
 <div class="minis" id="minis"></div></section>
 <section class="w" style="padding-top:0"><h2>Seu orçamento em três passos</h2><ol class="passos">
 <li><h3>Preencha os dados</h3><p>Informe seu nome, o tipo de obra e o endereço.</p></li><li><h3>Envie pelo WhatsApp</h3><p>Sua mensagem é montada automaticamente. Basta confirmar o envio.</p></li><li><h3>Combine os detalhes</h3><p>Continue a conversa e, se puder, envie fotos e medidas do local.</p></li></ol></section>
@@ -81,25 +95,33 @@ model-viewer:active{cursor:grabbing}
 <a class="bt flut" href="https://wa.me/5511978698668" target="_blank" rel="noopener"><img src="assets/whatsapp.svg" alt="">WhatsApp</a>
 <script>
 const $=id=>document.getElementById(id);
-customElements.whenDefined('model-viewer').then(()=>customElements.get('model-viewer').minimumRenderScale=1);
 const M=[['casa','Casa','Quatro águas, telhas em tom escuro e frontão que valoriza a entrada da casa.'],['garagem','Garagem','Cobertura metálica de uma água, prática e com espaço livre para manobrar os carros.'],['galpao','Galpão','Telhas metálicas para grandes vãos, com exaustores eólicos que ajudam na ventilação.'],['comercial','Prédio comercial','Cobertura metálica oculta pela platibanda, para uma fachada limpa e moderna.'],['predio','Edifício','Cobertura metálica para o topo de edifícios com vários pavimentos.']];
 let i=0;const v=$('vid'),fim=()=>$('tela').classList.add('fim');
 const resto=[...document.querySelectorAll('body>section,#orcamento')];
 let travado=true,parado=0,antes=0;
 history.scrollRestoration='manual';scrollTo(0,0);
 document.documentElement.classList.add('trava');resto.forEach(e=>e.inert=true);
-const soltar=()=>{travado=false;clearInterval(vigia);document.documentElement.classList.remove('trava');resto.forEach(e=>e.inert=false)};
+const soltar=()=>{travado=false;clearInterval(vigia);document.documentElement.classList.remove('trava');resto.forEach(e=>e.inert=false);observar()};
 const vigia=setInterval(()=>{if(document.hidden)return;parado=v.currentTime>antes?0:parado+1;antes=v.currentTime;if(parado>=8){fim();soltar()}},1000);
-v.addEventListener('ended',()=>{fim();soltar();setTimeout(()=>{if(scrollY<40&&!location.hash&&!document.activeElement.closest('form'))$('modelos').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},1500)},{once:true});v.addEventListener('error',()=>{fim();soltar()});
+v.addEventListener('ended',()=>{fim();soltar();setTimeout(()=>{if(scrollY<40&&!location.hash&&!document.activeElement.closest('form'))$('maquete').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},1500)},{once:true});v.addEventListener('error',()=>{fim();soltar()});
 v.play().catch(e=>e.name==='NotAllowedError'&&(soltar(),1)&&addEventListener('pointerdown',()=>{if(!v.ended)v.play()},{once:true}));
-function carregar(a,n){const m=$('mv'),por=()=>{if(i===n&&window.MAQ&&MAQ[a])m.src=MAQ[a]};
-if(window.MAQ&&MAQ[a])return por();m.removeAttribute('src');const s=document.createElement('script');s.src='assets/'+a+'.js';s.onload=por;document.body.append(s)}
-function ver(n){i=(n+M.length)%M.length;const[a,t,d]=M[i],m=$('mv');$('nome').textContent=t;$('desc').textContent=d;m.poster='assets/'+a+'.jpg';carregar(a,n=i);m.alt='Maquete 3D: '+t;$('foto').src='assets/'+a+'.jpg';$('foto').alt='Imagem: '+t;$('tipo').value=t;
-[...$('minis').children].forEach((b,k)=>b.setAttribute('aria-current',k==i))}
-M.forEach(([a,t],k)=>{const b=document.createElement('button');b.innerHTML=`<img src="assets/${a}.jpg" alt=""><span>${t}</span>`;b.onclick=()=>ver(k);$('minis').append(b);$('tipo').add(new Option(t))});
+function carregar3d(){
+const lib=document.createElement('script');lib.type='module';lib.src='https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js';document.head.append(lib);
+customElements.whenDefined('model-viewer').then(()=>customElements.get('model-viewer').minimumRenderScale=1);
+const d=document.createElement('script');d.src='assets/casa.js';d.onload=()=>{if(window.MAQ&&MAQ.casa)$('mv').src=MAQ.casa};document.body.append(d)}
+let visto=false;
+function observar(){if(visto)return;visto=true;
+if(!window.IntersectionObserver)return carregar3d();
+const o=new IntersectionObserver(x=>{if(x.some(y=>y.isIntersecting)){o.disconnect();carregar3d()}},{rootMargin:'600px'});o.observe($('maquete'))}
+$('rever').onclick=()=>{$('tela').classList.remove('fim');v.currentTime=0;v.play().catch(fim)};
+function ver(n){i=(n+M.length)%M.length;const[a,t,d]=M[i];$('nome').textContent=t;$('desc').textContent=d;$('foto').src='assets/'+a+'.jpg';$('foto').alt='Imagem: '+t;$('tipo').value=t;
+[...$('minis').children].forEach((b,k)=>b.setAttribute('aria-current',k==i));
+const b=$('minis').children[i],c=$('minis');c.scrollTo({left:b.offsetLeft-c.offsetLeft-(c.clientWidth-b.offsetWidth)/2,behavior:'smooth'})}
+let tx=0,ty=0;const f=$('foto');
+f.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+f.addEventListener('touchend',e=>{const x=e.changedTouches[0].clientX-tx,y=e.changedTouches[0].clientY-ty;if(Math.abs(x)>50&&Math.abs(x)>Math.abs(y))ver(i+(x<0?1:-1))},{passive:true});
+M.forEach(([a,t],k)=>{const b=document.createElement('button');b.innerHTML=`<img src="assets/${a}.jpg" alt="" loading="lazy"><span>${t}</span>`;b.onclick=()=>ver(k);$('minis').append(b);$('tipo').add(new Option(t))});
 $('tipo').add(new Option('Reforma ou conserto'));
-const modo=img=>{$('foto').hidden=!img;$('mv').hidden=img;$('bimg').setAttribute('aria-pressed',img);$('b3d').setAttribute('aria-pressed',!img)};
-$('b3d').onclick=()=>modo(false);$('bimg').onclick=()=>modo(true);
 $('ant').onclick=()=>ver(i-1);$('prox').onclick=()=>ver(i+1);
 $('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);const a=document.createElement('a');a.href='https://wa.me/5511978698668?text='+encodeURIComponent(`Olá! Quero um orçamento de telhado.\nNome: ${d.get('nome')}\nTipo: ${d.get('tipo')}\nEndereço: ${d.get('end')}\nCidade/bairro: ${d.get('local')}\nDetalhes: ${d.get('obs')||'-'}`);a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove()};
 ver(0);
